@@ -1,0 +1,485 @@
+/* ===================================
+   صدقة جارية على روح الحاجة سعاد إبراهيم حماد
+   تصميم: مصطفى زيدان
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body::before{
+
+    content:
+    "﴿كل نفس ذائقة الموت﴾  ﴿وبشر الصابرين﴾  ﴿إن رحمة الله قريب من المحسنين﴾  سبحان الله  الحمد لله  لا إله إلا الله  الله أكبر  استغفر الله  ﴿فاذكروني أذكركم﴾";
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    z-index:-1;
+
+    opacity:.1;
+
+    font-size:50px;
+
+    line-height:90px;
+
+    word-spacing:30px;
+
+   color:#0a2d22;
+
+    padding:40px;
+
+    pointer-events:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    background:#0f3d2e;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:sticky;
+    top:0;
+    z-index:999;
+    box-shadow:0 3px 15px rgba(0,0,0,.2);
+}
+
+.logo{
+    color:#d8b36a;
+    font-size:28px;
+    font-weight:800;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#d8b36a;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:80px;
+    padding:100px 8%;
+
+    background:
+    linear-gradient(
+    rgba(248,245,239,.95),
+    rgba(248,245,239,.95));
+}
+
+.hero-image img{
+
+    width:100%;
+    max-width:520px;
+
+    border-radius:30px;
+
+    border:8px solid #d8b36a;
+
+    box-shadow:
+    0 0 30px rgba(216,179,106,.6),
+    0 15px 40px rgba(0,0,0,.25);
+
+    transition:.4s;
+}
+
+.hero-image img:hover{
+
+    transform:scale(1.02);
+
+}
+.hero-image{
+
+    position:relative;
+
+}
+
+.hero-image::after{
+
+    content:"رحمها الله رحمة واسعة";
+
+    position:absolute;
+
+    bottom:-20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    background:#d8b36a;
+
+    color:#0f3d2e;
+
+    padding:10px 25px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+}
+.hero-content{
+    flex:1;
+}
+
+.hero-content h1{
+    font-size:55px;
+    line-height:1.6;
+    margin-bottom:25px;
+    color:#143f31;
+}
+
+.hero-content span{
+    display:block;
+    color:#a8741d;
+}
+
+.verse{
+
+    background:white;
+
+    padding:30px;
+
+    border-right:8px solid #d8b36a;
+
+    border-radius:20px;
+
+    font-size:30px;
+
+    line-height:2.2;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.hero-content p{
+    font-size:22px;
+    line-height:2;
+    margin-bottom:25px;
+}
+
+#prayBtn{
+    background:#0f3d2e;
+    color:white;
+    border:none;
+    padding:18px 35px;
+    border-radius:50px;
+    font-size:22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#prayBtn:hover{
+    background:#1c5b46;
+    transform:translateY(-3px);
+}
+
+.author{
+    margin-top:25px;
+    color:#a8741d;
+    font-size:24px;
+    font-weight:700;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stats{
+    padding:70px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    background:#0f3d2e;
+}
+
+.stat-box{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.stat-box h2{
+    color:#0f3d2e;
+    font-size:50px;
+}
+
+.stat-box p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+.section{
+    padding:90px 8%;
+    animation:fadeIn 1s ease;
+}
+
+.section h2{
+    text-align:center;
+    color:#143f31;
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 5px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:25px;
+    color:#0f3d2e;
+    font-size:28px;
+}
+
+.card button{
+    background:#caa14d;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* =========================
+   TASBEEH
+========================= */
+
+.tasbeeh{
+    text-align:center;
+}
+
+#counter{
+    font-size:90px;
+    color:#0f3d2e;
+    margin-bottom:30px;
+}
+
+.tasbeeh button{
+    padding:18px 35px;
+    border:none;
+    border-radius:50px;
+    font-size:22px;
+    margin:10px;
+    cursor:pointer;
+    color:white;
+    background:#0f3d2e;
+}
+
+/* =========================
+   RANDOM BOX
+========================= */
+
+.random-box{
+    background:white;
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.random-box p{
+    font-size:28px;
+    line-height:2;
+    margin-bottom:30px;
+}
+
+.random-box button{
+    background:#caa14d;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* =========================
+   DUA BOX
+========================= */
+
+.dua-box{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    font-size:30px;
+    line-height:2;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* =========================
+   MODAL
+========================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.7);
+    z-index:1000;
+}
+
+.modal-content{
+    background:white;
+    width:90%;
+    max-width:900px;
+    margin:5% auto;
+    padding:40px;
+    border-radius:20px;
+    position:relative;
+    line-height:2;
+    font-size:22px;
+    max-height:80vh;
+    overflow-y:auto;
+}
+
+.close{
+    position:absolute;
+    left:25px;
+    top:15px;
+    font-size:40px;
+    cursor:pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#0f3d2e;
+    color:white;
+    text-align:center;
+    padding:60px 8%;
+}
+
+footer h3{
+    color:#d8b36a;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+footer p{
+    margin:15px 0;
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1000px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .verse{
+        font-size:22px;
+    }
+
+    nav{
+        display:none;
+    }
+}
+
+@media(max-width:600px){
+
+    .hero-content h1{
+        font-size:30px;
+    }
+
+    .section h2{
+        font-size:32px;
+    }
+
+    #counter{
+        font-size:65px;
+    }
+
+    .random-box p,
+    .dua-box{
+        font-size:22px;
+    }
+
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}

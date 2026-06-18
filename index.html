@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدقة جارية على روح الحاجة سعاد إبراهيم حماد</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+        <!-- صورة المشاركة -->
+<meta property="og:image" content="images/preview.jpg" />
+
+<!-- عنوان الموقع -->
+<meta property="og:title" content="صدقة جارية على روح الحاجة سعاد إبراهيم حماد" />
+
+<!-- وصف الموقع -->
+<meta property="og:description" content="صدقة جارية على روح الحاجة سعاد إبراهيم حماد" />
+
+<!-- رابط الموقع -->
+<meta property="og:url" content="https://yourwebsite.com" />
+
+<meta property="og:type" content="website" />
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="navbar">
+
+        <div class="logo">
+             🕋 صدقة جاريةعلي روح جدتي 🧕🤲🤍
+        </div>
+
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#azkar">الأدعية</a>
+            <a href="#quran">آية قرآنية</a>
+            <a href="#hadith">الأحاديث</a>
+            <a href="#dua">الدعاء للمرحومة</a>
+           <a href="#" id="shareBtn">مشاركة</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-image">
+
+            <img src="img/WhatsApp Image 2026-06-18 at 1.04.45 PM.jpeg" alt="الحاجة سعاد إبراهيم حماد">
+
+        </div>
+
+        <div class="hero-content">
+
+            <h1>
+                صدقة جارية على روح
+                <span>
+                    المرحومة الحاجة سعاد إبراهيم حماد
+                </span>
+            </h1>
+
+            <div class="verse">
+
+                ﴿ كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ
+                وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ
+                يَوْمَ الْقِيَامَةِ ﴾
+
+            </div>
+
+            <p>
+
+                نسأل الله أن يجعل هذا العمل صدقة جارية
+                وأن يتقبل الدعاء والذكر وقراءة القرآن
+                في ميزان حسنات المرحومة.
+
+            </p>
+
+            <button id="prayBtn">
+                اللهم ارحمها واغفر لها
+            </button>
+
+            <div class="author">
+                مقدم من مصطفى زيدان
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Statistics -->
+
+    <section class="stats">
+
+        <div class="stat-box">
+            <h2 id="tasbeehCount">0</h2>
+            <p>تسبيحة</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="istighfarCount">0</h2>
+            <p>استغفار</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="duaCount">0</h2>
+            <p>دعاء</p>
+        </div>
+
+    </section>
+
+
+    <!-- Azkar -->
+
+    <section class="section" id="azkar">
+
+        <h2>ادعيه للمتوفيه</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>دعاء للمتوفيه لرحمه مولاها 🤲</h3>
+                <button onclick="showMorningAzkar()">
+                    عرض الأن
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>آيات عن الرحمة والمغفرة📖</h3>
+                <button onclick="showEveningAzkar()">
+                    عرض الأن
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>كلمات وفاء وذكرى❤️🧕</h3>
+                <button onclick="showSleepAzkar()">
+                    عرض الأن
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Tasbeeh -->
+
+    <section class="section">
+
+        <h2>السبحة الإلكترونية</h2>
+
+        <div class="tasbeeh">
+
+            <h1 id="counter">0</h1>
+
+            <button onclick="tasbeeh()">
+                سبحان الله
+            </button>
+
+            <button onclick="resetTasbeeh()">
+                إعادة
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Quran -->
+
+    <section class="section" id="quran">
+
+        <h2>آية قرآنية</h2>
+
+        <div class="random-box">
+
+            <p id="ayah">
+
+                ﴿ فَاذْكُرُونِي أَذْكُرْكُمْ ﴾
+
+            </p>
+
+            <button onclick="randomAyah()">
+                آية جديدة
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Hadith -->
+
+    <section class="section" id="hadith">
+
+        <h2>حديث شريف</h2>
+
+        <div class="random-box">
+
+            <p id="hadithText">
+
+                خيركم من تعلم القرآن وعلمه
+
+            </p>
+
+            <button onclick="randomHadith()">
+                حديث جديد
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Dua -->
+
+    <section class="section" id="dua">
+
+        <h2>دعاء للمرحومة</h2>
+
+        <div class="dua-box">
+
+            اللهم اغفر للحاجة سعاد إبراهيم حماد
+            وارحمها رحمة واسعة
+            واجعل قبرها روضة من رياض الجنة.
+
+        </div>
+
+    </section>
+
+
+    <!-- Modal -->
+
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeModal()">
+                ×
+            </span>
+
+            <div id="modalText"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer id="share">
+
+        <h3>
+            جميع الحقوق محفوظة © مصطفى زيدان
+        </h3>
+
+        <p>
+
+            هذا الموقع صدقة جارية على روح
+            المرحومة الحاجة سعاد إبراهيم حماد
+
+        </p>
+
+        <p>
+
+            اللهم تقبل هذا العمل واجعله
+            في ميزان حسناتها
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
